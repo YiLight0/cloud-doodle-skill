@@ -1,4 +1,4 @@
 interface:
   display_name: "Cloud Doodle｜云朵涂鸦"
-  short_description: "识别真实云形并添加克制的原创动物手绘线条"
-  default_prompt: "使用 $cloud-doodle 分析我上传的云朵照片，选择最贴合云形的原创可爱动物并完成涂鸦编辑。"
+  short_description: "配准真实云边，创作有故事感的原创动物涂鸦"
+  default_prompt: "使用 $cloud-doodle 配准我上传照片的真实云边，选择最贴合轮廓的原创可爱动物，并用连贯手绘线和可选故事道具完成编辑。"
